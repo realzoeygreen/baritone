@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           java-version: '25'
-          distribution: temurin
+          distribution: zulu
       - run: chmod +x gradlew && ./gradlew build
       - uses: actions/upload-artifact@v7
         with:
